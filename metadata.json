@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Registrar",
+  "description": "Full-stack student management system with Firebase authentication, Firestore database, CRUD workflows for students, courses, grades, and attendance, and exportable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
